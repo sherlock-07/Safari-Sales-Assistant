@@ -1,0 +1,77 @@
+// ── Safari Sales OS: Bootstrap Design System ──
+
+// 1. Color Tokens
+$obsidian: #050C0A;
+$forest: #0F2A1E;
+$savanna: #D4A84B;
+$sand: #F1EDE4;
+
+// 2. Bootstrap Core Overrides
+$primary: $savanna;
+$body-bg: $obsidian;
+$body-color: $sand;
+$card-bg: rgba($forest, 0.7);
+$card-border-color: rgba($savanna, 0.2);
+$navbar-dark-bg: rgba($obsidian, 0.9);
+$dropdown-bg: $forest;
+$dropdown-link-color: $sand;
+$dropdown-divider-bg: rgba($sand, 0.1);
+
+// Import Bootstrap
+@import "bootstrap/scss/bootstrap";
+
+// 3. Custom Utility Classes
+.glass-panel {
+    background: rgba($forest, 0.85);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-card {
+    background: rgba($forest, 0.6);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba($savanna, 0.1);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    border-radius: 20px;
+}
+
+.btn-savanna {
+    background-color: $savanna;
+    color: $obsidian;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    padding: 0.8rem 2rem;
+    border-radius: 12px;
+    border: none;
+    transition: all 0.3s ease;
+    
+    &:hover {
+        background-color: lighten($savanna, 10%);
+        transform: translateY(-2px);
+        box-shadow: 0 10px 20px rgba($savanna, 0.3);
+    }
+}
+
+.safari-grid {
+    background-image: radial-gradient(rgba($savanna, 0.1) 1px, transparent 1px);
+    background-size: 40px 40px;
+}
+
+.text-glow {
+    text-shadow: 0 0 15px rgba($savanna, 0.6);
+}
+
+.brand-font {
+    font-family: 'Syne', sans-serif;
+}
+
+// Custom Animations
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade {
+    animation: fadeIn 0.8s ease-out forwards;
+}
