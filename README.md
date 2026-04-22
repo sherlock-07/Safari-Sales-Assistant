@@ -1,58 +1,94 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
-
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+  <img src="public/assets/logo_master.png" width="120" alt="Safari Sales OS Logo">
 </p>
 
-## About Laravel
+# Safari Sales Operating System (OS) 🦁
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+> **The Industry-Standard CRM & Logistics Hub for Elite Safari Operators.**
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Welcome to the **Safari Sales OS**, a mission-critical platform engineered for high-end safari agencies. From the Serengeti to the Maasai Mara, this OS provides unyielding efficiency in the most challenging terrain on Earth.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+---
 
-## Learning Laravel
+## 🛠️ The Technology Stack
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+Built on a "Wild-First" architecture, our stack ensures reliability in zero-signal environments.
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+- **Backend**: [Laravel 11+](https://laravel.com) (PHP 8.2+)
+- **Frontend**: [React 19](https://react.dev) with [Inertia.js](https://inertiajs.com)
+- **UI Engine**: [Bootstrap 5](https://getbootstrap.com) (Customized via Sass)
+- **Offline Core**: [Dexie.js](https://dexie.org) (IndexedDB) for local data persistence
+- **PWA Engine**: [Vite PWA Plugin](https://vite-pwa-org.netlify.app/)
+- **Bundler**: [Vite 8](https://vitejs.dev) (Rolldown)
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+---
 
-## Agentic Development
+## 🏗️ Architectural Core
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+### 1. Offline-First Design (Wild Mode)
+Understanding that safari operators often work in remote "black zones," the system uses a **Dexie.js** layer to cache critical mission data (Itineraries, Guest Profiles, Quotes) locally.
+- **Background Sync**: Automatic delta-syncing when a node reconnects to a field signal.
+- **Local Persistence**: Data remains available even if the browser is closed or the device is rebooted.
 
+### 2. Design System: Forest & Savanna
+The UI is built on a custom **Sass-based Bootstrap** theme designed for low eye-strain in high-glare field environments.
+- **Palette**: Midnight Obsidian (`#050C0A`), Savannah Sun (`#D4A84B`), Bone Sand (`#F1EDE4`).
+- **Typography**: Inter (UI) and Syne (Brand).
+
+---
+
+## 🚀 Environment Setup
+
+### 1. Prerequisites
+- PHP 8.2+
+- Node.js 20+
+- MySQL 8+
+- Composer & NPM
+
+### 2. Physical Installation
 ```bash
-composer require laravel/boost --dev
+# 1. Clone & Install Dependencies
+composer install
+npm install
 
-php artisan boost:install
+# 2. Environment Configuration
+# Copy .env.example to .env and configure your safari_db
+php artisan key:generate
+php artisan storage:link
+
+# 3. Database Migration & Seed (Test Data)
+php artisan migrate --seed
+
+# 4. Launch Development Node
+npm run dev
+php artisan serve
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+---
 
-## Contributing
+## 📂 Core Modules
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+- **Expedition Control**: Real-time management of active safaris and guide assignments.
+- **Guest CRM**: Hyper-personalized guest profiles including dietary needs, medical history, and previous sightings.
+- **Lightning Quotations**: Multi-currency pricing engine that handles seasonally fluctuating lodge rates.
+- **Fleet & Lodge Hub**: Logistics management for Land Rovers and accommodation availability.
 
-## Code of Conduct
+---
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+## 🤝 For Co-Developers
 
-## Security Vulnerabilities
+### Commit Standards
+We follow a mission-inspired commit structure:
+- `feat: [Module]` - New capabilities
+- `fix: [Node]` - Resolving runtime errors
+- `refactor: [Infrastructure]` - Structural changes (e.g., Bootstrap migration)
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+### PWA Development
+When testing PWA features, ensure you are running the application over HTTPS (or localhost) and monitor the Service Worker status in the browser DevTools.
 
-## License
+---
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+<p align="center">
+  Built for the brave. Designed for the wild.<br/>
+  <b>© 2026 Safari Sales Operating System.</b>
+</p>
